@@ -106,4 +106,4 @@ mcp_server.py     MCP server
 
 This is a cleaned version of my dissertation code. The agent prompt and tool logic are unchanged. The bootstrap uses a different random seed, so its intervals differ slightly from the report.
 
-**AI use:** I used AI tools during the dissertation, in line with the university guidelines and as declared in the report. I used Claude to restructure the code for this repository, write its tests and draft this README.
+**AI use:** I used AI tools during the dissertation, in line with the university guidelines and as declared in the report.

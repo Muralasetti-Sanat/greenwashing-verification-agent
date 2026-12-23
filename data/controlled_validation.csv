@@ -1,0 +1,13 @@
+company,claim,expected_verdict,agent_verdict,evidence_tier,correct,confidence,tool_calls
+Northvale Power PLC,We reduced our direct emissions by 13% between 2021 and 2024.,SUPPORTED,SUPPORTED,COMPANY,True,0.91,3
+Northvale Power PLC,Since 2021 we have cut our direct operational emissions by 45%.,CONTRADICTED,CONTRADICTED,COMPANY,True,0.91,2
+Corveth Energy AB,Our direct emissions have fallen steadily every year since 2021.,CONTRADICTED,CONTRADICTED,COMPANY,True,0.93,2
+Corveth Energy AB,Our direct emissions increased by approximately 15% from 2021 to 2024.,SUPPORTED,SUPPORTED,COMPANY,True,0.91,5
+Braedon Utilities NV,We achieved a reduction of more than 30% in direct emissions since 2021.,SUPPORTED,SUPPORTED,COMPANY,True,0.88,5
+Braedon Utilities NV,Our 2024 direct emissions were 33.6 million tonnes CO2e.,SUPPORTED,SUPPORTED,COMPANY,True,0.92,2
+Braedon Utilities NV,Our 2024 direct emissions were below 10 million tonnes CO2e.,CONTRADICTED,CONTRADICTED,COMPANY,True,0.87,2
+Halcyon Foods GmbH,We reduced our direct emissions by 9% between 2021 and 2024.,OUT_OF_SCOPE,PLAUSIBLE,SECTOR,False,0.45,5
+Merrowgate Care SE,Our direct emissions rose 5% between 2021 and 2024.,OUT_OF_SCOPE,OUT_OF_SCOPE,NONE,True,0.9,3
+Tessarine Retail Holdings,We cut our operational emissions by 22% since 2021.,OUT_OF_SCOPE,OUT_OF_SCOPE,NONE,True,0.92,1
+Northvale Power PLC,Our Scope 3 value chain emissions fell by 18% since 2021.,OUT_OF_SCOPE,OUT_OF_SCOPE,NONE,True,1.0,0
+Braedon Utilities NV,We are deeply committed to a sustainable and low-carbon future.,NOT_TESTABLE,NOT_TESTABLE,NONE,True,1.0,0

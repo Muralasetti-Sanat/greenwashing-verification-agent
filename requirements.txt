@@ -1,0 +1,11 @@
+# Tools, agent, evaluation, dashboard and tests
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+matplotlib>=3.7
+anthropic>=0.40
+mcp<2
+streamlit>=1.30
+python-dotenv>=1.0
+openpyxl>=3.1
+pytest>=8.0
